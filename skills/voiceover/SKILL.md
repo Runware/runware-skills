@@ -26,7 +26,6 @@ Turn a written script into natural spoken audio with directed delivery: the righ
 - **Default expressive narration: Fish Audio S2.1 Pro** (`fishaudio:s2.1@pro`). Flagship multilingual TTS with rich bracket-tag control over emotion and paralanguage, 80+ languages, fast streaming. Best general voiceover pick.
 - **Conversational / realtime delivery: Inworld Realtime TTS-2** (`inworld:tts@2`). Free-form natural-language steering tags and built-in `settings.textNormalization` for clean speech from raw text. Strong for assistants, IVR, support agents.
 - **Preset premium timbres: Qwen3-TTS CustomVoice** (`alibaba:qwen@3-tts-1.7b-customvoice`). Nine preset voices with a style hint via `positivePrompt`. Runware Optimized.
-- **Streaming dialogue-style TTS: Dia2 2B** (`runware:dia2@2b`). Real-time streaming with non-verbal cues and speaker tags. Runware Optimized.
 - Confirm each is `live` and inspect its exact fields via `runware-models` + `runware-run` before calling. Never hardcode a stale choice.
 
 ## Workflow
